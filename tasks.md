@@ -5,3 +5,4 @@
 - Complete university assignments.
 - Prepare for exams.
 - Practice Git and GitHub.
+- Prepare the project for submission.
