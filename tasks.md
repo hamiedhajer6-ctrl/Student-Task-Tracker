@@ -4,3 +4,4 @@
 - Review computer networks.
 - Complete university assignments.
 - Prepare for exams.
+- Practice Git and GitHub.
